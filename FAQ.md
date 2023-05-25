@@ -27,6 +27,10 @@ It uses the information you supply to find the method it wants to patch, then re
 
 
 
+## How Does the ModManager Work?
+
+The `ModManager` adds a setting adds a few commands
+
 ## What Does Harmony Struggle With?
 
 * Extending enums.  I'm not aware of a good way to do something like add an additional `PropertyInt` property.
