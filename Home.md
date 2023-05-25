@@ -36,21 +36,9 @@ If you use a different directory than `C:\ACE\Server` for your server or want a 
   * Find-ReplaceAll the `HintPath` so mods are referencing your server's assemblys:
     `C:\ACE\Server\`  --> `C:\My\Server\`
 
-
-
-<details open><summary>Modify Template</summary>
-<video src="https://github.com/aquafir/ACE.BaseMod/assets/83029060/18d2fdd7-cad6-4a91-8402-45b3e332f212"></video>
-</details>
-
-
-
 Export the `BaseMod` template so it shows up as a new project type in Visual Studio:
 
 * `Project->Export Template->`ACE.BaseMod selected`->Next->Finish`
-
-<details><summary>Export Template</summary>
-<video src="https://github.com/aquafir/ACE.BaseMod/assets/83029060/196bfe5e-b54b-4b54-b28a-fc5eb572e6d3"></video>
-</details>
 
 
 
@@ -60,7 +48,26 @@ Export the `BaseMod` template so it shows up as a new project type in Visual Stu
 * Search for `ACE.BaseMod` (or whatever template you're using)
 * `Next->` Name it what you want `->Create`
 
-<details><summary>Create a BaseMod Project</summary>
-<video src="https://github.com/aquafir/ACE.BaseMod/assets/83029060/db4b4b2d-3b07-4e2f-b98e-72e83cb9ca19"></video>
-</details>
+
+---
+
+## Videos
+
+### Modify Template
+
+https://github.com/aquafir/ACE.BaseMod/assets/83029060/0892b11d-a6a4-4244-a568-696139fd52e3
+
+### Export Template
+
+https://github.com/aquafir/ACE.BaseMod/assets/83029060/0a1db3e4-d7da-4b81-8f54-21b70cdf0caa
+
+### Create a BaseMod Project
+
+https://github.com/aquafir/ACE.BaseMod/assets/83029060/3fa041f3-ec4d-43d9-844c-f3c437660498
+
+
+
+
+
+
 
