@@ -22,7 +22,7 @@ Recommended:
 * Extract the contents of `ACE.BaseMod-master` from this repository.  
 * Open `ACE.BaseMod.sln` with Visual Studio
 
-If you use a different directory than `C:\ACE\Server` for your server or want a different mod folder than `C:\ACE\Mods\` you may need to change the template ([video](https://github.com/aquafir/ACE.BaseMod/wiki/Setup-Videos#modify-template)) or the settings.  If you use the defaults you can skip these steps.
+If you use a different directory than `C:\ACE\Server` for your server or want a different mod folder than `C:\ACE\Mods\` you may need to change the template ([video](https://github.com/aquafir/ACE.BaseMod/wiki/Videos#modify-template)) or the settings.  If you use the defaults you can skip these steps.
 
 * Set the `ModsDirectory` set in your `Config.js` file:
 ```
@@ -38,13 +38,13 @@ If you use a different directory than `C:\ACE\Server` for your server or want a 
   * Find-ReplaceAll the `HintPath` so mods are referencing your server's assemblies:
     `C:\ACE\Server\`  --> `C:\My\Server\`
 
-Export ([video](https://github.com/aquafir/ACE.BaseMod/wiki/Setup-Videos#export-template)) the `BaseMod` template so it shows up as a new project type in Visual Studio:
+Export ([video](https://github.com/aquafir/ACE.BaseMod/wiki/Videos#export-template)) the `BaseMod` template so it shows up as a new project type in Visual Studio:
 
 * `Project->Export Template->`ACE.BaseMod selected`->Next->Finish`
 
 
 
-## Creating a Mod ([Video](https://github.com/aquafir/ACE.BaseMod/wiki/Setup-Videos#create-a-basemod-project))
+## Creating a Mod ([Video](https://github.com/aquafir/ACE.BaseMod/wiki/Videos#create-a-basemod-project))
 
 * `Ctrl+Shift+N` or `File->New->Project`
 * Search for `ACE.BaseMod` (or whatever template you're using)
@@ -64,11 +64,11 @@ If you have the Harmony extension installed creating a patch is as simple as:
 * Paste that in your mod.
 
 #### Example Videos
-* [Postfix](https://github.com/aquafir/ACE.BaseMod/wiki/Setup-Videos#postfix) does something after a method
-* [Prefix](https://github.com/aquafir/ACE.BaseMod/wiki/Setup-Videos#prefix-override) does something before a method.  
+* [Postfix](https://github.com/aquafir/ACE.BaseMod/wiki/Videos#postfix) does something after a method
+* [Prefix](https://github.com/aquafir/ACE.BaseMod/wiki/Videos#prefix-override) does something before a method.  
 	* If it is `bool` and returns false it will skip the patched method.
-	* You can also have a [void prefix](https://github.com/aquafir/ACE.BaseMod/wiki/Setup-Videos#prefix-void)
-* For either type of patch if you want to modify the value of a parameter [mark it with](https://github.com/aquafir/ACE.BaseMod/wiki/Setup-Videos#ref) the `ref` keyword.
+	* You can also have a [void prefix](https://github.com/aquafir/ACE.BaseMod/wiki/Videos#prefix-void)
+* For either type of patch if you want to modify the value of a parameter [mark it with](https://github.com/aquafir/ACE.BaseMod/wiki/Videos#ref) the `ref` keyword.
 
 ### Categories
 
