@@ -32,3 +32,21 @@ https://github.com/aquafir/ACE.BaseMod/assets/83029060/c5867dc0-e8d6-4af7-88a4-0
 ### Commands, Hot-Reloads, and Mod Management
 
 https://github.com/aquafir/ACE.BaseMod/assets/83029060/515b954f-6cf8-4559-9f90-51154d6c7cb5
+
+----
+
+## Settings
+
+### Creating a Setting
+
+https://github.com/aquafir/ACE.BaseMod/assets/83029060/a322f8c1-9475-4fc8-85e0-cb1c9e3e868f
+
+### Loading Settings
+
+https://github.com/aquafir/ACE.BaseMod/assets/83029060/e2411360-398d-4343-a1ab-55fdeafa33a3
+
+### Saving Settings Changed by Mods
+
+https://github.com/aquafir/ACE.BaseMod/assets/83029060/518e3ce5-f48f-43b4-80c6-813ca33545a5
+
+
