@@ -27,15 +27,13 @@ It uses the information you supply to find the method it wants to patch, then re
 
 
 
-## How Does the ModManager Work?
-
-The `ModManager` adds a setting adds a few commands
 
 ## What Does Harmony Struggle With?
 
-* Extending enums.  I'm not aware of a good way to do something like add an additional `PropertyInt` property.
+* Extending `enums`.  I'm not aware of a good way to do something like add an additional `PropertyInt` property.
 * Large methods.  Harmony is best at adding stuff before or after a method.  You can [replace](https://github.com/aquafir/ACE.BaseMod/blob/master/Samples/Balance/Patches/HealingDifficulty.cs#L36) the functionality of a method and skip it or use a [transpiler](https://github.com/aquafir/ACE.BaseMod/tree/master/Samples/CleaveTranspiler), but that isn't ideal.
 * Generic methods or generic classes are supposed to be tricky.
+* Harmony requires a `static` patch method to target
 * You'll need reflection ([like this](https://github.com/aquafir/ACE.BaseMod/blob/master/Samples/Respawn/SpawnHelper.cs#L17)) to  to get access to private members in ACE.  
 	* Where possible `nameof(Type.Member)` is used so you can find where something becomes incompatible with ACE, but inaccessible members are targeted with a string which won't give a compile-time error if ACE changes the names of things.
 * There's probably a good way of going about it but I haven't looked into how to make it easy to add dependencies of a mod (e.g, [AngouriMath](https://am.angouri.org/)) without also adding them to ACE and building.

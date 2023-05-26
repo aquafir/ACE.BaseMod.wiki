@@ -106,12 +106,18 @@ Add your name/description if you'd like.  If support for conflicts or dependenci
 
 ### Settings.json
 
-`BaseMod` uses some simple JSON serialization and a `FileWatcher` that detects changes and shuts down/restarts `PatchClass` instead of the entire mod.
+`BaseMod` uses some simple JSON serialization to add persistent settings.
 
-* To use it, add properties to `Settings.cs`
-
+* [Add properties](https://github.com/aquafir/ACE.BaseMod/wiki/Videos#creating-a-setting) to `Settings.cs`
+* When you start the mod, if `Settings.json` is missing, it will be created with the default values
+* A `FileWatcher` [detects changes](https://github.com/aquafir/ACE.BaseMod/wiki/Videos#loading-settings) and `Starts`/`Shutsdown` the `PatchClass` instead of the entire `Mod`
+* If the mod is [making changes to the settings](https://github.com/aquafir/ACE.BaseMod/wiki/Videos#saving-settings-changed-by-mods) and needs to save them out, call `SaveSettings()` in `Shutdown()`
+* You can open `Settings.json` with the command `/mod s [part of mod name]`
 
 
 
 ### Debugging
+
+Debugger is likely going to disconnect any active clients, but if you need to step through what is happening in a mod, you can trigger the debugger by calling `Debugger.Break()`
+
 
