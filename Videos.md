@@ -50,3 +50,14 @@ https://github.com/aquafir/ACE.BaseMod/assets/83029060/e2411360-398d-4343-a1ab-5
 https://github.com/aquafir/ACE.BaseMod/assets/83029060/518e3ce5-f48f-43b4-80c6-813ca33545a5
 
 
+## Manual Example
+
+This is an outdated example from start to finish of creating a mod using annotations without the Harmony extension.
+
+### VoidCap Creation
+
+https://user-images.githubusercontent.com/83029060/200917023-1ebe4b19-231f-495a-b1d6-c87415bd7690.mp4
+
+### Loading and Testing
+
+https://user-images.githubusercontent.com/83029060/200917047-62b9cf09-e57a-4926-b5e1-a925a1ec3c0b.mp4
