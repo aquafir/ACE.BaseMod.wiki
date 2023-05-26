@@ -63,7 +63,20 @@ If you have the Harmony extension installed creating a patch is as simple as:
 * Choose `Annotated Prefix` or `Annotated Postfix` to copy the appropriate Harmony annotations to your clipboard.
 * Paste that in your mod.
 
-In `PatchClass` there is a region called `Patches` with a commented out
+#### Example Videos
+* [Postfix](https://github.com/aquafir/ACE.BaseMod/wiki/Setup-Videos#postfix) does something after a method
+* [Prefix](https://github.com/aquafir/ACE.BaseMod/wiki/Setup-Videos#prefix-override) does something before a method.  
+	* If it is `bool` and returns false it will skip the patched method.
+	* You can also have a [void prefix](https://github.com/aquafir/ACE.BaseMod/wiki/Setup-Videos#prefix-void)
+* For either type of patch if you want to modify the value of a parameter [mark it with](https://github.com/aquafir/ACE.BaseMod/wiki/Setup-Videos#ref) the `ref` keyword.
+
+### Categories
+
+* Any class with a `[HarmonyPatch]` will have annotated patches within it added if `PatchAll()` is being used.
+* By default `PatchAllUncategorized()` is used, which will ignore anything with a category:
+	* `[HarmonyPatchCategory("categoryName")]` 
+	* See [Balance](https://github.com/aquafir/ACE.BaseMod/blob/master/Samples/Balance/Patches/ArmorMod.cs#L4) for an example of selectively applying patches.
+* `PatchClass` has a region called `Patches` with a commented-out prefix.
 
 
 ### Add a Command
@@ -90,3 +103,15 @@ You, or a server operator using a published mod, can control some behavior of mo
 * `RegisterCommands` determines if commands found in the mod will be added
 
 Add your name/description if you'd like.  If support for conflicts or dependencies are added in the future this is where they'll be.
+
+### Settings.json
+
+`BaseMod` uses some simple JSON serialization and a `FileWatcher` that detects changes and shuts down/restarts `PatchClass` instead of the entire mod.
+
+* To use it, add properties to `Settings.cs`
+
+
+
+
+### Debugging
+
