@@ -23,7 +23,7 @@ It uses the information you supply to find the method it wants to patch, then re
 * Runs `Postfixes`
 * All patch options have the ability to change the inputs and returned value of the patches method.
 
-![[patch-logic.svg]]
+![[patch-logic.png]]
 
 
 
