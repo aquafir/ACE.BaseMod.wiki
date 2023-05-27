@@ -2,7 +2,7 @@
 
 The minimum you need is:
 
-* ACE installation with `ModManager` from [my fork](https://github.com/aquafir/ACE/tree/feat_mods) 
+* ACE installation with `ModManager` ([added to ACE 5/25/2023](https://github.com/ACEmulator/ACE/commit/23a7a41a04ba1e609313eef44ccb2cc7a57f87d2)) 
 * [Visual Studio Community](https://visualstudio.microsoft.com/downloads/) (or IDE of choice)
   * `.NET desktop development` workload
   * `ASP.NET and web development` (optional)
@@ -114,7 +114,12 @@ Add your name/description if you'd like.  If support for conflicts or dependenci
 * If the mod is [making changes to the settings](https://github.com/aquafir/ACE.BaseMod/wiki/Videos#saving-settings-changed-by-mods) and needs to save them out, call `SaveSettings()` in `Shutdown()`
 * You can open `Settings.json` with the command `/mod s [part of mod name]`
 
+### Dependencies
 
+You are able to use things like NuGet packages.  The best approach still needs to be looked into, but one way to do it is:
+
+* Add a package to your mod.  Do not copy on build.
+* Add the same package to ACE and build.
 
 ### Debugging
 
