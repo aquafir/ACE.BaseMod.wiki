@@ -4,7 +4,7 @@ The `ModManager` adds:
 * A setting for the `ModsDirectory` in your `Config.js`
 * Commands through the existing ACE command handler for managing mods
 * Something to shut down mods when the server shuts down
-* Something to find, load, and active mods when the server starts
+* Something to find, load, and activate mods when the server starts
 	* Loading and hot-reloading is handled through [DotNetCorePlugins](https://github.com/natemcmaster/DotNetCorePlugins)
 
 If there are no mods in the mod folder the additions of the fork will do nothing.
