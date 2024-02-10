@@ -10,8 +10,6 @@ The minimum you need is:
 Recommended:
 
 * [Harmony Extension](https://github.com/aquafir/HarmonyExtension/releases/download/v1.0.5/HarmonyExtension.vsix) for Visual Studio ([GitHub](https://github.com/aquafir/HarmonyExtension) might have a newer release)
-* [VS Code](https://code.visualstudio.com/Download)
-  * [Polyglot Notebooks](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.dotnet-interactive-vscode).
 * ACE repository
 * [This repository](https://github.com/aquafir/ACE.BaseMod/archive/refs/heads/master.zip)
 
