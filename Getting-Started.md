@@ -2,7 +2,8 @@
 
 The minimum you need is:
 
-* ACE installation with `ModManager` ([added to ACE 5/25/2023](https://github.com/ACEmulator/ACE/commit/23a7a41a04ba1e609313eef44ccb2cc7a57f87d2)) 
+* **Debug** ACE installation with `ModManager` ([added to ACE 5/25/2023](https://github.com/ACEmulator/ACE/commit/23a7a41a04ba1e609313eef44ccb2cc7a57f87d2)) 
+  * Mods work on Release builds, but building a mod referencing a Release build of ACE has had issues.  Thanks to Bradley of [Sundering](https://discord.gg/AEtVJVwCXP) for confirming.
 * [Visual Studio Community](https://visualstudio.microsoft.com/downloads/) (or IDE of choice)
   * `.NET desktop development` workload
   * `ASP.NET and web development` (optional)
